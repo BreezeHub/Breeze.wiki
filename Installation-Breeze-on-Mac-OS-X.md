@@ -89,4 +89,8 @@ And now we wait. It takes around 37 blocks until tumbling is finished. In this e
 
 When tumbling is over you will see a balance appearing at the right side. Check the destination column or log into your output wallet.
 
+## Tips
+
+When you have received coins from the faucet, but they are not getting confirmed in Breeze, please shutdown Breeze and open your browser and paste this line into it: http://localhost:5000/api/notifications/sync?from=1196490 after that, start Breeze up and wait until the blocks are synced (down right under the wallet).
+
 _DISCLAIMER: This is an Alpha release and still a work in progress. Mostly this version is to show you how tumbling is working. The devs are still fine tuning the software. This is a very CPU stressed piece of art, so bear with us when something is not going right. If you have questions, please join Slack to get some help._
