@@ -85,7 +85,7 @@ Now that we have received them we need to wait until they are confirmed. And whe
 
 ![tumblingbusy](https://s26.postimg.org/lg9l3fegp/Screen_Shot_2017-09-20_at_14.49.26.png)
 
-And now we wait. It takes around 37 blocks until tumbling is finished. In this early stage we don't have a check where you can see where it is at the moment, but overall it takes 6.17 hours to tumble your coins.
+And now we wait. It takes around 37 blocks until tumbling is finished. In this early stage we don't have a check where you can see where they are at the moment, but overall it takes 6.17 hours to tumble your coins.
 
 When tumbling is over you will see a balance appearing at the right side. Check the destination column or log into your output wallet.
 
